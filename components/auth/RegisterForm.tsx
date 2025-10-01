@@ -47,7 +47,7 @@ const RegisterForm = () => {
       phoneNumber: "",
       password: "",
       confirmPassword: "",
-      roleId: "",
+      role: "",
     },
   })
 
@@ -193,7 +193,7 @@ const RegisterForm = () => {
               <>
                 <FormField
                   control={form.control}
-                  name="roleId"
+                  name="role"
                   render={({ field }) => (
                     <FormItem>
                       <FormLabel className="flex items-center gap-2">

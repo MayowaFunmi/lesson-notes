@@ -1,12 +1,12 @@
+'use client'
+
 import RegisterForm from '@/components/auth/RegisterForm'
 import React from 'react'
 
-const RegisterPage = () => {
+export default function SignUpPage() {
   return (
     <div>
       <RegisterForm />
     </div>
   )
 }
-
-export default RegisterPage

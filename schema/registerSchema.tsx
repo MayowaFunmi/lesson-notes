@@ -5,11 +5,12 @@ const registerSchema = z.object({
   email: z.email('Invalid email address'),
   firstName: z.string().min(3, 'First name is required and should be at least 3 characters long'),
   lastName: z.string().min(3, 'Last name is required and should be at least 3 characters long'),
+  gender: z.string().min(3, 'Gender is required and should be at least 3 characters long'),
   middleName: z.string().optional(),
   phoneNumber: z.string().min(10, 'Phone number must be at least 10 digits long'),
   password: z.string().min(6, 'Password must be at least 6 characters long'),
   confirmPassword: z.string(),
-  roleId: z.string().min(1, 'Role ID is required'),
+  role: z.string().min(1, 'Role is required'),
 }).refine((data) => data.password === data.confirmPassword, {
   path: ['confirmPassword'],
   message: 'Passwords do not match',
